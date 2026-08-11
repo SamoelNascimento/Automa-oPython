@@ -1,0 +1,62 @@
+=== RELATÓRIO DE PREÇOS DA LIVRARIA (EM REAIS) ===
+
+Livro: A Light in the Attic
+Preço: R$ 326,15
+--------------------------------------------------
+Livro: Tipping the Velvet
+Preço: R$ 338,56
+--------------------------------------------------
+Livro: Soumission
+Preço: R$ 315,63
+--------------------------------------------------
+Livro: Sharp Objects
+Preço: R$ 301,27
+--------------------------------------------------
+Livro: Sapiens: A Brief History of Humankind
+Preço: R$ 341,65
+--------------------------------------------------
+Livro: The Requiem Red
+Preço: R$ 142,69
+--------------------------------------------------
+Livro: The Dirty Little Secrets of Getting Your Dream Job
+Preço: R$ 210,04
+--------------------------------------------------
+Livro: The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull
+Preço: R$ 112,96
+--------------------------------------------------
+Livro: The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics
+Preço: R$ 142,38
+--------------------------------------------------
+Livro: The Black Maria
+Preço: R$ 328,54
+--------------------------------------------------
+Livro: Starving Hearts (Triangular Trade Trilogy, #1)
+Preço: R$ 88,14
+--------------------------------------------------
+Livro: Shakespeare's Sonnets
+Preço: R$ 130,16
+--------------------------------------------------
+Livro: Set Me Free
+Preço: R$ 110,00
+--------------------------------------------------
+Livro: Scott Pilgrim's Precious Little Life (Scott Pilgrim #1)
+Preço: R$ 329,43
+--------------------------------------------------
+Livro: Rip it Up and Start Again
+Preço: R$ 220,63
+--------------------------------------------------
+Livro: Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991
+Preço: R$ 360,68
+--------------------------------------------------
+Livro: Olio
+Preço: R$ 150,44
+--------------------------------------------------
+Livro: Mesaerion: The Best Science Fiction Stories 1800-1849
+Preço: R$ 236,82
+--------------------------------------------------
+Livro: Libertarianism for Beginners
+Preço: R$ 323,38
+--------------------------------------------------
+Livro: It's Only the Himalayas
+Preço: R$ 284,57
+--------------------------------------------------
